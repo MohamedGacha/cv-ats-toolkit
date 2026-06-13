@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<office:document xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0"
+                 xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0"
+                 xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0"
+                 xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0"
+                 xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0"
+                 xmlns:dc="http://purl.org/dc/elements/1.1/"
+                 xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0"
+                 office:version="1.2"
+                 office:mimetype="application/vnd.oasis.opendocument.text">
+
+  <office:meta>
+    <dc:title>CV - [Prenom Nom] - [Intitule du poste]</dc:title>
+    <dc:subject>CV - [Intitule du poste cible]</dc:subject>
+    <dc:creator>[Prenom Nom]</dc:creator>
+    <meta:initial-creator>[Prenom Nom]</meta:initial-creator>
+    <meta:keyword>[mots-cles, separes, par, des, virgules]</meta:keyword>
+  </office:meta>
+
+  <office:font-face-decls>
+    <style:font-face style:name="Liberation Sans" svg:font-family="'Liberation Sans'" style:font-family-generic="swiss" style:font-pitch="variable"/>
+  </office:font-face-decls>
+
+  <office:styles>
+    <style:default-style style:family="paragraph">
+      <style:paragraph-properties fo:hyphenate="false"/>
+      <style:text-properties style:font-name="Liberation Sans" fo:font-size="10pt" fo:language="fr" fo:country="FR"/>
+    </style:default-style>
+    <style:style style:name="Standard" style:family="paragraph"/>
+    <style:style style:name="Name" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0.08cm"/>
+      <style:text-properties fo:font-size="20pt" fo:font-weight="bold" fo:color="#1F4E79"/>
+    </style:style>
+    <style:style style:name="Headline" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0.06cm"/>
+      <style:text-properties fo:font-size="12pt" fo:font-weight="bold"/>
+    </style:style>
+    <style:style style:name="Sub" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0.06cm"/>
+      <style:text-properties fo:font-size="10pt"/>
+    </style:style>
+    <style:style style:name="Contact" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="center" fo:margin-top="0cm" fo:margin-bottom="0.02cm"/>
+      <style:text-properties fo:font-size="10pt"/>
+    </style:style>
+    <style:style style:name="SectionH" style:family="paragraph">
+      <style:paragraph-properties fo:margin-top="0.26cm" fo:margin-bottom="0.10cm" fo:padding-bottom="0.05cm" fo:border-bottom="0.5pt solid #1F4E79" fo:keep-with-next="always"/>
+      <style:text-properties fo:font-size="13pt" fo:font-weight="bold" fo:color="#1F4E79"/>
+    </style:style>
+    <style:style style:name="Body" style:family="paragraph">
+      <style:paragraph-properties fo:text-align="left" fo:margin-top="0cm" fo:margin-bottom="0.05cm"/>
+      <style:text-properties fo:font-size="10pt"/>
+    </style:style>
+    <style:style style:name="Job" style:family="paragraph">
+      <style:paragraph-properties fo:margin-top="0.14cm" fo:margin-bottom="0.04cm" fo:keep-with-next="always"/>
+      <style:text-properties fo:font-size="10pt"/>
+    </style:style>
+    <style:style style:name="Bullet" style:family="paragraph">
+      <style:paragraph-properties fo:margin-left="0.5cm" fo:text-indent="-0.3cm" fo:margin-top="0cm" fo:margin-bottom="0.03cm"/>
+      <style:text-properties fo:font-size="10pt"/>
+    </style:style>
+    <style:style style:name="B" style:family="text">
+      <style:text-properties fo:font-weight="bold"/>
+    </style:style>
+  </office:styles>
+
+  <office:automatic-styles>
+    <style:page-layout style:name="PL1">
+      <style:page-layout-properties fo:page-width="21cm" fo:page-height="29.7cm" style:print-orientation="portrait" fo:margin-top="1.1cm" fo:margin-bottom="1.0cm" fo:margin-left="1.5cm" fo:margin-right="1.5cm" style:writing-mode="lr-tb"/>
+    </style:page-layout>
+  </office:automatic-styles>
+
+  <office:master-styles>
+    <style:master-page style:name="Standard" style:page-layout-name="PL1"/>
+  </office:master-styles>
+
+  <office:body>
+    <office:text>
+
+      <text:p text:style-name="Name">PRENOM NOM</text:p>
+      <text:p text:style-name="Headline">[Intitule exact du poste vise]</text:p>
+      <text:p text:style-name="Sub">[Diplome / niveau] – disponible [date]</text:p>
+      <text:p text:style-name="Contact">email@exemple.com | +33 6 00 00 00 00 | Ville, Pays</text:p>
+      <text:p text:style-name="Contact">linkedin.com/in/identifiant | github.com/identifiant</text:p>
+
+      <text:p text:style-name="SectionH">Profil</text:p>
+      <text:p text:style-name="Body">[2 a 4 lignes : positionnement, specialite, technos cles (vraies), niveau, disponibilite. Aucun mot invente.]</text:p>
+
+      <text:p text:style-name="SectionH">Competences techniques</text:p>
+      <text:p text:style-name="Body"><text:span text:style-name="B">Langages :</text:span> [...]</text:p>
+      <text:p text:style-name="Body"><text:span text:style-name="B">Back-end :</text:span> [...]</text:p>
+      <text:p text:style-name="Body"><text:span text:style-name="B">Front-end :</text:span> [...]</text:p>
+      <text:p text:style-name="Body"><text:span text:style-name="B">Bases de donnees :</text:span> [...]</text:p>
+      <text:p text:style-name="Body"><text:span text:style-name="B">Outils / DevOps :</text:span> [...]</text:p>
+
+      <text:p text:style-name="SectionH">Experience professionnelle</text:p>
+      <text:p text:style-name="Job"><text:span text:style-name="B">[Intitule du poste]</text:span> – [Entreprise], [Ville] | [mois aaaa] – [mois aaaa]</text:p>
+      <text:p text:style-name="Bullet">• [Verbe d'action : realisation concrete avec la stack reelle.]</text:p>
+      <text:p text:style-name="Bullet">• [...]</text:p>
+      <text:p text:style-name="Job"><text:span text:style-name="B">[Poste precedent]</text:span> – [Entreprise], [Ville] | [dates]</text:p>
+      <text:p text:style-name="Bullet">• [...]</text:p>
+      <text:p text:style-name="Bullet">• [...]</text:p>
+
+      <text:p text:style-name="SectionH">Projets</text:p>
+      <text:p text:style-name="Bullet">• <text:span text:style-name="B">[Nom du projet]</text:span> ([date]) – [une ligne]. Stack : [...]</text:p>
+      <text:p text:style-name="Bullet">• <text:span text:style-name="B">[Autre projet]</text:span> – [une ligne]. Stack : [...]</text:p>
+
+      <text:p text:style-name="SectionH">Formation</text:p>
+      <text:p text:style-name="Job"><text:span text:style-name="B">[Diplome]</text:span> – [Ecole / universite], [Ville] | [dates]</text:p>
+      <text:p text:style-name="Bullet">• [Specialisations / cours cles, si pertinent.]</text:p>
+
+      <text:p text:style-name="SectionH">Langues</text:p>
+      <text:p text:style-name="Body">[Langue] : [niveau] | [Langue] : [niveau (certifie si reel)] | [Langue] : [niveau]</text:p>
+
+      <text:p text:style-name="SectionH">Centres d'interet</text:p>
+      <text:p text:style-name="Body">[2 a 4 centres d'interet concrets.]</text:p>
+
+    </office:text>
+  </office:body>
+</office:document>

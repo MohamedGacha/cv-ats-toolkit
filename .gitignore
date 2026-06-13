@@ -1,0 +1,10 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local Claude Code overrides
+.claude/settings.local.json
+
+# Generated CV/letter output (if the toolkit is ever run from this folder)
+*.pdf
+*.docx
